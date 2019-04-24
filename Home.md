@@ -47,10 +47,12 @@ These extensions all work differently to protect your privacy. Some block tracki
 * Search Encrypt
 
 ## Use VPNs
-VPNs keep your IP address hidden by redirecting your internet connection through virtual networks. One thing to note about VPNs is that you should choose a reputable one. Otherwise you may just be sharing your internet behavior with another company.
-* NordVPN
-* Private Internet Access VPN
-* TunnelBear VPN
+VPNs keep your IP address hidden by redirecting your internet connection through virtual networks. One thing to note about VPNs is that you should choose a reputable one. Otherwise, you may just be sharing your internet behavior with another company.
+* [NordVPN](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=15989)
+* [Private Internet Access](https://privateinternetaccess.com)
+* [Perfect-Privacy](https://perfect-privacy.com)
+* [ExpressVPN](https://www.expressvpn.com)
+
 Read More About Privacy: [Complete Beginner’s Guide to Internet Safety & Privacy](https://choosetoencrypt.com/privacy/complete-beginners-guide-to-internet-safety-privacy/)
 
 Search Encrypt believes that delivering useful products on the internet is possible without sacrificing users’ privacy. Unfortunately, many of the most powerful companies in the world have made data collection and aggregation central to their business models.
